@@ -1,10 +1,8 @@
 const text = [
-    "Full Stack Developer",
+    "Full Stack web Developer",
     "Cloud Computing Learner",
-    "Python Developer",
-    "Web Designer"
+    "B.Sc. Computer Science Graduate",
 ];
-
 let i = 0;
 let j = 0;
 let current = "";
